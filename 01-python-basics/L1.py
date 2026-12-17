@@ -22,3 +22,10 @@ if age >= 18:
 else:
     print("You are not eligible")
 
+# variable types in python
+# int,float,str,bool, list, tuple, set, dict
+
+# Check the type of variable
+print(type(a))  # Output = <class 'int'>
+print(type(age))  # Output = <class 'int'>
+
