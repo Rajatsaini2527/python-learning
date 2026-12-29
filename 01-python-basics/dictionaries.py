@@ -28,3 +28,19 @@ thisBranddict = {
   "year": 1964
 }
 print(thisBranddict["brand"])
+
+# Accessing Items
+
+'''You can access the items of a dictionary by referring to its key name, inside square brackets:'''
+
+# Example 
+# Get your own Python Server
+
+thisdict1 = {
+  "brand": "Ford",
+  "model": "Mustang",
+  "year": 1964
+}
+x = thisdict1['model']
+
+
